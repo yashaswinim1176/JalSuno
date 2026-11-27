@@ -1,0 +1,6 @@
+{
+  "name": "JalSuno",
+  "description": "AI-powered voice-first water complaint platform for India supporting Kannada, Hindi, and English.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
