@@ -1,5 +1,7 @@
 # JalSuno — Real-Time Voice-First Water Complaint Platform for India
 
+Live demo link : https://jalsuno.vercel.app/
+
 JalSuno is an AI-powered, real-time, mobile-friendly voice platform that enables citizens across Indian villages, towns, and cities to report water supply problems, pipeline leaks, low pressure, and contaminated water simply by speaking in **English**, **Hindi (हिन्दी)**, or **Kannada (ಕನ್ನಡ)**.
 
 ## Key Features
